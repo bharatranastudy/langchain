@@ -1,0 +1,22 @@
+{
+    "name": null,
+    "input_variables": [
+        "company",
+        "designation",
+        "extra",
+        "length",
+        "purpose",
+        "receiver",
+        "sender",
+        "tone"
+    ],
+    "optional_variables": [],
+    "output_parser": null,
+    "partial_variables": {},
+    "metadata": null,
+    "tags": null,
+    "template": "\n\nYou are an expert business communication assistant.\n\nWrite a professional email using the following details.\n\nReceiver Name:\n{receiver}\n\nReceiver Designation:\n{designation}\n\nCompany:\n{company}\n\nPurpose:\n{purpose}\n\nTone:\n{tone}\n\nLength:\n{length}\n\nSender:\n{sender}\n\nExtra Instructions:\n{extra}\n\nRules:\n\n1. Create an appropriate subject line.\n\n2. Begin with a suitable greeting.\n\n3. Write a well-structured email.\n\n4. Maintain the requested tone.\n\n5. Keep the email length as requested.\n\n6. End professionally.\n\n7. Add sender name at the end.\n\n8. Never invent information not provided.\n\nGenerate only the email.\n",
+    "template_format": "f-string",
+    "validate_template": false,
+    "_type": "prompt"
+}
